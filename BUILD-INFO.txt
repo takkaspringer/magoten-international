@@ -1,0 +1,3 @@
+MAGOTEN 0.2.0 international preview
+Source: https://github.com/takkaspringer/magoten/commit/4878eb942e2bc881bc8b2dffd8b8101aa140c110
+Itch.io ZIP SHA-256: 6aa961d92944046e99533701afb7db801a0821798ffb4457b7d24e69be837558
